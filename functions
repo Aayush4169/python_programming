@@ -1,0 +1,11 @@
+def hello():
+    print("Hello aayush")
+
+hello()
+
+
+def sum(a=5,b=10):
+    return a+b
+
+
+print(sum())

@@ -1,0 +1,13 @@
+a = int(input("enter a number"))
+
+try:
+    print(10/a)
+except Exception as e:
+    print(f"you have an error {e}")
+else:
+    print("execute when except not execute")
+finally:
+    print("always execute")
+print("divide is succesfulll")
+
+

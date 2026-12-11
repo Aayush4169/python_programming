@@ -1,0 +1,42 @@
+print("hello world")
+integer = 4
+cdecimal = 5/6
+string= "aayush"
+boolean = True
+print(type(integer))
+print(type(cdecimal))
+print(type(string))
+print(type(boolean))
+
+a= 65
+b = "A"
+print(chr(a))
+print(ord(b))
+
+#str = "shercoder"
+#print(str[0:3:3])
+
+con =False
+print(bool(con))
+print(type(str(con)))
+
+"""name = str(input("enter you name"))
+age =  int (input("Enter your age"))
+print("my name is", name ,"and age is" , age,)  # normal way to print
+
+print(f"my name is {name} and age is {age}")"""
+
+# operators
+
+print((32/5)) # gives float value
+print( (32//5))  # floor division gives only int value 
+
+print(32>32.1)  #we can compare two numbers but not string and numbers
+
+# logical  operators
+
+print(5<3 or 5>6 and 9>8 and 10>9 or 11>10  and 5<10)
+print(True != False)
+
+
+

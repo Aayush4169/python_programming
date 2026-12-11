@@ -1,0 +1,48 @@
+# money = int(input("enter the money vlaue"))
+
+# if money<10:
+#     print("i will buy chocolate")
+#     if money<5:
+#         print("but only 1  cocolate")
+#     else:
+#         print("buy two chocolate")
+# elif money>10 and money<=20:
+#     print("i will buy icecreame")
+#     if money<15:
+#         print("i will buy only one icecreame")
+#     else :
+#         print("i  will  buy two icecream")
+# else :
+#     print("iwill buy cone")
+
+
+
+# some practice qiuestionn
+
+# num1 =  int(input("enter number 1 :-"))
+# num2 =  int(input("enter number 2 :-"))
+
+# if num1>num2:
+#     print("greater number is", num1)
+# else :
+#     print("greater number is"  , num2)
+
+
+
+# gender = str(input("enter your gender"))
+# if gender == 'M':
+#     print("Good morning sir")
+# elif gender=="F":
+#     print("good morning  mam")
+# else:
+#     print("good morning unknown")
+
+
+# question number 3 
+
+num = int(input("enter a number"))
+
+if num %2==0:
+    print("given number is even")
+else :
+    print("given nnumber is odd")

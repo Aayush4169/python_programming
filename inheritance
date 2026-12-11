@@ -1,0 +1,60 @@
+# class Animal:
+#     def __init__(self,name):
+#         self.name = name
+
+#     def show(self):
+#         print(f"your name is {self.name}")
+
+# class person(Animal):
+#     def __init__(self):
+#        # self.age = age
+#        pass
+
+#     def show(self):
+#         print(f"your name is ")
+        
+
+
+# p1 = person()
+# p1.show()
+
+# #  mutilevel inheritance 
+
+# class Father:
+#     def __init__(self,type):
+#         self.type = type
+#     pass
+
+# class Mother:
+#     def __init__(self):
+#         pass
+
+# class Child(Father,Mother):
+#     def __init__(self,name,type):
+#        super().__init__(type)
+#        self.name = name 
+
+
+# ch = Child("aayush","father")
+
+
+# multiple inheritance
+
+class Animal :
+    def __init__(self,name):
+        self.name = name
+
+class cow(Animal) :
+    def __init__(self,name,eat):
+        super().__init__(name)
+        self.eat = eat
+
+class bachda(cow):
+    def __init__(self,name,eat, size):
+        super().__init__(name,eat)
+        self.size = size
+
+
+bc = bachda("bholu","grass",100)
+print(bc.name)
+

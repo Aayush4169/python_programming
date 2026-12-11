@@ -1,0 +1,54 @@
+# class factory:
+#     a = " 112"
+#     def __init__(self,material,pockets):
+#         print("hell in a cell")
+#         self.material = material
+#         self.pockets = pockets
+#     def hello(self):
+#         print(f"hello aayush your priducts are {self.material},{self.pockets}")
+#     print("hello world")
+
+# # factory()
+# # print(factory().a)
+# # factory().hello()
+
+# # creating an object
+
+# reebook = factory("leather",3)
+# reebook.hello()
+
+
+
+class Animal:
+    name ="Aayush"
+    def __init__(self,age):
+        self.age= age
+        self.name = "yadav"
+
+    def hello(self):
+       
+        print(f"your name is {self.name},{Animal.name} and your age is {self.age}")
+
+    @classmethod
+    def  hello2(cls):
+        cls.name = "piyush"
+        print(f"hello mr {cls.name}")
+
+    @staticmethod
+    def hello3():
+        print(Animal.name)
+
+
+
+an = Animal(21)
+# an.hello()
+an.hello2()
+# an.hello()
+print(an.name)
+#
+print(an.name)
+an2 = Animal(22)
+print(an2.name)
+an2.hello()
+an3 = Animal(45)
+print(an3.name)
